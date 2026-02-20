@@ -175,6 +175,18 @@ Key commits made during GSoC 2025:
 
 All changes are pushed to my forked repository: [SalmanDeveloperz/fossology](https://github.com/SalmanDeveloperz/fossology).
 
+- **Other Pull Requests**:
+  - [https://github.com/fossology/fossology/pull/3212](https://github.com/fossology/fossology/pull/3212)
+  - [https://github.com/fossology/fossology/pull/3037](https://github.com/fossology/fossology/pull/3037)
+  - [https://github.com/fossology/fossology/pull/2958](https://github.com/fossology/fossology/pull/2958)
+  - [https://github.com/fossology/fossology/pull/2957](https://github.com/fossology/fossology/pull/2957)
+  - [https://github.com/fossology/fossology/pull/2955](https://github.com/fossology/fossology/pull/2955)
+  - [https://github.com/fossology/fossology/pull/2952](https://github.com/fossology/fossology/pull/2952)
+  - [https://github.com/fossology/fossology/pull/2947](https://github.com/fossology/fossology/pull/2947)
+  - [https://github.com/fossology/fossology/pull/3314](https://github.com/fossology/fossology/pull/3314)
+    
+[All of PRs can be viewed here](https://github.com/fossology/fossology/pulls?q=is%3Apr+author%3ASalmanDeveloperz+is%3Aclosed)
+
 <h1 align = "center" id = "connections">Documentation </h1>
 
 Throughout the 13 weeks of the GSoC period, I consistently created weekly documentation to track and record my progress. Week-wise documentation can be found in the following links:

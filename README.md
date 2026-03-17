@@ -175,7 +175,7 @@ Key commits made during GSoC 2025:
 
 All changes are pushed to my forked repository: [SalmanDeveloperz/fossology](https://github.com/SalmanDeveloperz/fossology).
 
-- **Other Pull Requests**:
+- **Pull Requests**:
   - [https://github.com/fossology/fossology/pull/3212](https://github.com/fossology/fossology/pull/3212)
   - [https://github.com/fossology/fossology/pull/3037](https://github.com/fossology/fossology/pull/3037)
   - [https://github.com/fossology/fossology/pull/2958](https://github.com/fossology/fossology/pull/2958)
